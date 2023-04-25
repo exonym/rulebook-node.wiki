@@ -432,6 +432,10 @@ common rule $r_0$.  Without a common rule, it is a different rulebook.
 | 2 |$H_0 \longrightarrow H_2$| $[\begin{matrix} x_0 & x_1 & x_2 \end{matrix}]$  |$[\begin{matrix} 0 & 0 & x_3 \end{matrix}]$|$[\begin{matrix} x_0 & x_1 & 0 \end{matrix}]$|
 | 3 |$H_1 \longrightarrow H_2$| $[\begin{matrix} x_0 & x_1 \end{matrix}]$        |$[\begin{matrix} 0 & 0 & x_3 \end{matrix}]$|$[\begin{matrix} x_0 & x_1 & 0 \end{matrix}]$|
 
+|Display|Test|
+|---|---|
+||<span>&#36;&#91;&#92;begin&#123;matrix&#125; x&#8320;&#95; &amp; x&#8321;&#95; &amp; x&#8322;&#95; &#92;end&#123;matrix&#125;&#93;</span>|
+
 Cases 1 & 2 have distinct rules at the origin. Cases 2 & 3 have distinct rules at 
 the destination.
 
