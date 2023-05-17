@@ -211,7 +211,7 @@ Utility, Producer, or Consumer.
 Consider that holocaust denial is illegal in many European countries, but 
 free speech in the US.
 
-<!-- $$
+$$
  \begin{matrix}
    &  &  &  H&  & & \\
    &  & \nearrow & &\nwarrow &  &  \\
@@ -219,10 +219,7 @@ free speech in the US.
    & \uparrow & &  &  & \uparrow &  \\
   ... & H_{US,0} & &  &  & H_{EU,0} & ... \\
  \end{matrix}
-$$ -->
-
-
-![law inheritance](law-inheritance.png)
+$$
 
 
 The rulebook document may have a `public` rule targeted directly at 

@@ -342,11 +342,17 @@ pooling, Alice cannot borrow credentials.
 
 Consider Advocates controlling for rules, as follows:
 
-&emsp; $H_0 := \begin{matrix}[r_0 && r_1  && r_2]\end{matrix}$
+$$
+H_0 := \begin{matrix}[r_0 && r_1  && r_2]\end{matrix}
+$$
 
-&emsp; $H_1 := \begin{matrix}[r_0 && r_1]\end{matrix}$
+$$
+$H_1 := \begin{matrix}[r_0 && r_1]\end{matrix}
+$$
 
-&emsp; $H_2 := [\begin{matrix}r_0 && r_1  && r_3 \end{matrix}]$
+$$
+H_2 := [\begin{matrix}r_0 && r_1  && r_3 \end{matrix}]
+$$
 
 #### Exonym Matricies
 Each node maintains two public exonym matricies; $\mathbf{X}$ and $\mathbf{Y}$
@@ -448,6 +454,10 @@ __Case 3__
 **Destination $\mathbf{Y}$:** $[\begin{matrix} x_0 & x_1 & 0 \end{matrix}]$
 
 
+
+|Display|Test|
+|---|---|
+||<span>&#36;&#91;&#92;begin&#123;matrix&#125; x&#8320;&#95; &amp; x&#8321;&#95; &amp; x&#8322;&#95; &#92;end&#123;matrix&#125;&#93;</span>|
 
 Cases 1 & 2 have distinct rules at the origin. Cases 2 & 3 have distinct rules at 
 the destination.
