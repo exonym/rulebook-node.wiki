@@ -420,11 +420,34 @@ they are already honest under.
 To move from one rulebook to another will always be detected via the 
 common rule $r_0$.  Without a common rule, it is a different rulebook.
 
-|Case|Advocate Migration| Origin Exonyms                                   |  Destination $\mathbf{X}$ | Destination $\mathbf{Y}$ |
-|---|---|--------------------------------------------------|---|---|
-| 1 |$H_0 \longrightarrow H_1$| $[\begin{matrix} x_0 & x_1 & x_2 \end{matrix}]$ | $[\begin{matrix} 0 & 0 \end{matrix}]$|$[\begin{matrix} x_0 & x_1 \end{matrix}]$|
-| 2 |$H_0 \longrightarrow H_2$| $[\begin{matrix} x_0 & x_1 & x_2 \end{matrix}]$  |$[\begin{matrix} 0 & 0 & x_3 \end{matrix}]$|$[\begin{matrix} x_0 & x_1 & 0 \end{matrix}]$|
-| 3 |$H_1 \longrightarrow H_2$| $[\begin{matrix} x_0 & x_1 \end{matrix}]$        |$[\begin{matrix} 0 & 0 & x_3 \end{matrix}]$|$[\begin{matrix} x_0 & x_1 & 0 \end{matrix}]$|
+__Case 1__
+**Advocate Migration:** $H_0 \longrightarrow H_1$
+
+**Origin Exonyms:** $[\begin{matrix} x_0 & x_1 & x_2 \end{matrix}]$
+
+**Destination $\mathbf{X}$:** $[\begin{matrix} 0 & 0 \end{matrix}]$
+
+**Destination $\mathbf{Y}$:** $[\begin{matrix} x_0 & x_1 \end{matrix}]$
+
+__Case 2__
+**Advocate Migration:** $H_0 \longrightarrow H_2$
+
+**Origin Exonyms:** $[\begin{matrix} x_0 & x_1 & x_2 \end{matrix}]$
+
+**Destination $\mathbf{X}$:** $[\begin{matrix} 0 & 0 & x_3 \end{matrix}]$
+
+**Destination $\mathbf{Y}$:** $[\begin{matrix} x_0 & x_1 & 0 \end{matrix}]$
+
+__Case 3__
+**Advocate Migration:** $H_1 \longrightarrow H_2$
+
+**Origin Exonyms:** $[\begin{matrix} x_0 & x_1 \end{matrix}]$
+
+**Destination $\mathbf{X}$:** $[\begin{matrix} 0 & 0 & x_3 \end{matrix}]$
+
+**Destination $\mathbf{Y}$:** $[\begin{matrix} x_0 & x_1 & 0 \end{matrix}]$
+
+
 
 Cases 1 & 2 have distinct rules at the origin. Cases 2 & 3 have distinct rules at 
 the destination.
@@ -462,11 +485,11 @@ order $H_1 \rightarrow H_0 \rightarrow H_2$ to produce the matrix rows:
 
 
 
-&emsp; $\mathbf{X_{H_1}} = \begin{matrix}[x_0 & x_1]\end{matrix}$
+$\mathbf{X_{H_1}} = \begin{matrix}[x_0 & x_1]\end{matrix}$
 
-&emsp; $\mathbf{X_{H_0}} =  \begin{matrix}[0 && 0  && x_2]\end{matrix}$
+$\mathbf{X_{H_0}} =  \begin{matrix}[0 && 0  && x_2]\end{matrix}$
 
-&emsp; $\mathbf{X_{H_2}} = [\begin{matrix}0 && 0  && x_3 \end{matrix}]$
+$\mathbf{X_{H_2}} = [\begin{matrix}0 && 0  && x_3 \end{matrix}]$
 
 
 If Alice is reported by Bob (with evidence) for $r_3$, she is reported to $H_2$ who

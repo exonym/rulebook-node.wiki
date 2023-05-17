@@ -7,78 +7,55 @@
 > this first page, the reader should be able to see that the solution is fit for purpose.
 >
 
-# Understanding Exonym
-We believe in a self-governing web where everyone can have a voice in decision-making.
+# Exonym - The Future of Microservices
 
-Exonym facilitates the separation of utility from governance so that web users 
-can work together to build a safer, fairer web. 
+Join the evolution of a self-governing web where each participant has the power to contribute to decision-making processes. This advanced authentication system enables a transformative shift in governance, empowering web users to collectively shape a safer, more equitable web environment without sacrificing their privacy.
 
-## Aim
-To enable effective accountability for anonymous transactions on the open web.
+## Our Mission
 
-## Overview
-Exonym and Decentralised Rulebooks is a Transactional Governance framework. 
-A Rulebook is defined with a narrow context and can be 
-subscribed to voluntarily by anyone, and used to govern specific transactions. 
+Our aim is to ensure accountability for anonymous transactions on the open web, all the while safeguarding user privacy. Exonym combines the power of identity and anonymity, creating a unique system that enables users to engage securely and confidently in the digital landscape.
 
-The system is based on the notion of "Proving Current Honesty" and 
-allows anyone to fill any role.  Breaching a rulebook results in a 
-loss of privilege, and accountability is imposed only when the 
-offender tries to rejoin. 
+## An Overview
+Exonym, in conjunction with Decentralized Rulebooks, forms a comprehensive Transactional Governance framework that's user-friendly for non-technical users and flexible enough for developers. A Rulebook, established within a specific context, can be voluntarily subscribed to by users and applied to govern particular transactions, thereby navigating the complexities of the digital world with ease.
 
-A rulebook is decentralized between Sources, and 
-Advocates who form a strong reputation system and the right to govern 
-is established through these links.
+The system is built on the principle of "Proving Current Honesty", allowing anyone to adopt any role. A breach of a rulebook results in the loss of privileges, with accountability enforced upon the offender's attempt to rejoin, thereby promoting a more secure and responsible digital environment.
+
+Decentralized Rulebooks are distributed amongst Sources and Advocates, forming a resilient reputation system. The right to govern is established through these connections, introducing a decentralized authority model to your applications. 
+
+Exonym's Sybil service further fortifies this by resisting unauthorized clone accounts, ensuring a clear distinction between a user's real-world identity and their portable identity container. This active management of clone accounts provides an added layer of security and governance to their activities and capabilities.
+
+For developers, Exonym provides a robust API that allows for the development of applications with enhanced user privacy and transactional governance. This empowers developers to leverage the power of Exonym and Decentralized Rulebooks in their own innovative projects.
+
+Welcome to our wiki, where you'll be able to explore practical applications of this framework. If you're a casual web user prioritizing security, or a developer intrigued by decentralized governance solutions, Exonym and Decentralized Rulebooks might just be the key to a world of secure and accountable transactions.
 
 Next we'll look at a specific example of how this framework can be applied in practice.
 
 ### Rulebooks as a Method for Enforcing Regional Standards
-The web needs a solution to the problem of global governance 
-with regional regulations and we use advertising standards to 
-illustrate that. 
+Navigating global governance with regional regulations is a pressing issue on the web. A practical example of this can be seen in advertising standards. To illustrate how Exonym can address this, we use a single Rulebook that simply states "Follow advertising standards."
 
-By deploying Rulebooks, a country can regulate its own 
-advertising standards on the web in a 
-way that is incredibly low maintenance.
+This system enables a country to regulate its advertising standards on the web in a low-maintenance manner. It begins with the country installing a Rulebook node, a step that repatriates their advertising standards from private enterprises. This is accomplished by establishing the country as a Source and digital advertising agencies within it as Advocates, much like regional licensing. 
 
-The country installs a Rulebook node, which generates a small 
-amount of static data and that simple step is all that's needed
-to be able to repatriate their advertising standards from 
-private enterprise. 
+Agencies register their employees as representatives and enable automated onboarding. Any advertisement targeting a specific country is submitted to a whitebox database, accompanied by a proof of honesty. Ad services, like GoogleAds, confirm the ad's presence on the target country's whitebox and include the proof of honesty in the ad's metadata.
 
-This is achieved by establishing the country as a Source 
-and digital advertising agencies in their own country as Advocates. 
-It's a bit like regional licensing. In this case a license to 
-enforce advertising standards for ads targeted at that region.
+Each advertising agent, whether employed, independent, or foreign, subscribes to an Advocate in their own or the target country. They agree to comply with the regulations of that country by subscribing to one of its Advocates. This subscription model allows for regional control while maintaining global reach. If an agent's privilege is revoked due to a breach of the rules, they can no longer advertise in that region.
 
-The Source maintains a list of agencies they trust to follow and enforce 
-their standards, and the Advocates self-regulate to advertise in their 
-own country, just like they do today.
+This approach allows countries to escape the current paradigm of relying on private enterprises to enforce their standards. Existing government structures handle penalties for domestic breaches, while privilege revocation manages international breaches.
 
-When advertising in another country, they agree to comply with 
-the regulations of that country by subscribing to one of their 
-Advocates.
+By bringing together the features of Exonym and Rulebooks, this system enhances trust in online advertising and proposes a decentralized, permissionless method for regulatory compliance. It offers an innovative approach to a complex governance issue, paving the way for greater regional control and global accountability.
 
-The system enables countries to escape 
-the current paradigm of relying on private enterprise to enforce 
-their standards. Anyone who wants to advertise in that country 
-subscribes to one of the advocates. When actions are in the same 
-country, the government can apply penalties as there's already an 
-existing government structure. However, when someone from a different
-country breaks the rules, a report to the Advocate results in privilege revocation
-for that agent and now they can apply even penalties to
-anyone who breaks the rules, no matter where they are in the world.
+> A detailed explanation of 'how?' is below.
 
-The solution enables greater regional control and accountability, 
-and is an innovative approach to a complex governance problem.
+## Scheme Introduction
+Exonym uses unique, pseudonymous identifiers to track users' rule adherence while maintaining privacy. These identifiers, revealed at users' discretion, facilitate rule enforcement. Every system node publishes exonyms for the rules they control, with private mappings held by Advocates.
 
-> There is a Rulebook configuration point to note about this scheme.
-In this case the system ensures that an advertiser 
-who loses their privilege under one Advocate cannot switch to 
-another Advocate, but only within the same Source (country).
-This approach allows advertisers to advertise in multiple 
-countries, and if they violate the regulations of one country, 
-it only affects their privilege in that specific country. 
+The Sybil service uses facial recognition and fingerprinting for robust identity verification. This service prevents account duplication, manages bot revocations, and enables user accountability for rulebooks where they are applied.
+
+Users can subscribe to multiple Advocates, subject to rule compatibility, and migrate between Advocates as rules vary. Revocation of credentials happens via private mappings, rendering 'Proof of Honesty' tokens invalid.
+
+The 'Proof of Honesty' token provides anonymous revocation, balancing rule enforcement and user anonymity. Encrypted within the token, a revocation handle enables rule enforcement without identity exposure.
+
+Accountability is key, with penalties for non-adherence to rulebooks. The scheme's flexible structure manages user access, privacy, and rule enforcement, while ensuring rule adherence and applying penalties as needed.
+
 
 ## Transactional Concept
 <sup>[Notation Guide](notation.md)</sup>
