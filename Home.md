@@ -16,7 +16,7 @@ Exonym has two paradigm shifting features
 
 
 ## Aim
-To enable effective accountability for anonymous transactions on the open web.
+To enable effective and appropriate accountability for anonymous transactions on the open web.
 
 ## Overview
 Exonym and Decentralised Rulebooks is a Transactional Governance framework. 
