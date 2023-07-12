@@ -436,9 +436,9 @@ $[\begin{matrix} x_0 & x_1 & x_2 \end{matrix}]$
 
 **Destination**
 
-$\mathbf{X}$: $[\begin{matrix} 0 & 0 \end{matrix}]$
+$\mathbf{X} := [\begin{matrix} 0 & 0 \end{matrix}]$
 
-$\mathbf{Y}$: $[\begin{matrix} x_0 & x_1 \end{matrix}]$
+$\mathbf{Y} := [\begin{matrix} x_0 & x_1 \end{matrix}]$
 
 __Case 2 - Advocate Migration:__
 
@@ -450,9 +450,9 @@ $[\begin{matrix} x_0 & x_1 & x_2 \end{matrix}]$
 
 **Destination**
 
-$\mathbf{X}$: $[\begin{matrix} 0 & 0 & x_3 \end{matrix}]$
+$\mathbf{X} := [\begin{matrix} 0 & 0 & x_3 \end{matrix}]$
 
-$\mathbf{Y}$: $[\begin{matrix} x_0 & x_1 & 0 \end{matrix}]$
+$\mathbf{Y} := [\begin{matrix} x_0 & x_1 & 0 \end{matrix}]$
 
 **Case 3 - Advocate Migration:** 
 
@@ -464,9 +464,9 @@ $[\begin{matrix} x_0 & x_1 \end{matrix}]$
 
 **Destination**
 
-$\mathbf{X}$: $[\begin{matrix} 0 & 0 & x_3 \end{matrix}]$
+$\mathbf{X} := [\begin{matrix} 0 & 0 & x_3 \end{matrix}]$
 
-$\mathbf{Y}$: $[\begin{matrix} x_0 & x_1 & 0 \end{matrix}]$
+$\mathbf{Y} := [\begin{matrix} x_0 & x_1 & 0 \end{matrix}]$
 
 Cases 1 & 2 have distinct rules at the origin. Cases 2 & 3 have distinct rules at 
 the destination.
