@@ -505,13 +505,11 @@ without prior revocaton, in the
 order $H_1 \rightarrow H_0 \rightarrow H_2$ to produce the matrix rows:
 
 
+$$\mathbf{X_{H_1}} = \left[ \begin{array}{cc} x_0 & x_1 \end{array} \right]$$
 
-$\mathbf{X_{H_1}} = \begin{matrix}[x_0 & x_1]\end{matrix}$
+$$\mathbf{X_{H_0}} = \left[ \begin{array}{ccc} 0 & 0 & x_2 \end{array} \right]$$
 
-$\mathbf{X_{H_0}} =  \begin{matrix}[0 && 0  && x_2]\end{matrix}$
-
-$\mathbf{X_{H_2}} = [\begin{matrix}0 && 0  && x_3 \end{matrix}]$
-
+$$\mathbf{X_{H_2}} = \left[ \begin{array}{ccc} 0 & 0 & x_3 \end{array} \right]$$
 
 If Alice is reported by Bob (with evidence) for $r_3$, she is reported to $H_2$ who
 controls for that rule.  They can revoke and broadcast a revoke message, without any 
