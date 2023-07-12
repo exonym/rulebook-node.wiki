@@ -347,7 +347,7 @@ H_0 := \begin{matrix}[r_0 && r_1  && r_2]\end{matrix}
 $$
 
 $$
-$H_1 := \begin{matrix}[r_0 && r_1]\end{matrix}
+H_1 := \begin{matrix}[r_0 && r_1]\end{matrix}
 $$
 
 $$
@@ -426,38 +426,47 @@ they are already honest under.
 To move from one rulebook to another will always be detected via the 
 common rule $r_0$.  Without a common rule, it is a different rulebook.
 
-__Case 1__
-**Advocate Migration:** $H_0 \longrightarrow H_1$
+__Case 1 - Advocate Migration:__
 
-**Origin Exonyms:** $[\begin{matrix} x_0 & x_1 & x_2 \end{matrix}]$
+$H_0 \longrightarrow H_1$
 
-**Destination $\mathbf{X}$:** $[\begin{matrix} 0 & 0 \end{matrix}]$
+**Origin Exonyms:**
 
-**Destination $\mathbf{Y}$:** $[\begin{matrix} x_0 & x_1 \end{matrix}]$
+$[\begin{matrix} x_0 & x_1 & x_2 \end{matrix}]$
 
-__Case 2__
-**Advocate Migration:** $H_0 \longrightarrow H_2$
+**Destination**
 
-**Origin Exonyms:** $[\begin{matrix} x_0 & x_1 & x_2 \end{matrix}]$
+$\mathbf{X}$: $[\begin{matrix} 0 & 0 \end{matrix}]$
 
-**Destination $\mathbf{X}$:** $[\begin{matrix} 0 & 0 & x_3 \end{matrix}]$
+$\mathbf{Y}$: $[\begin{matrix} x_0 & x_1 \end{matrix}]$
 
-**Destination $\mathbf{Y}$:** $[\begin{matrix} x_0 & x_1 & 0 \end{matrix}]$
+__Case 2 - Advocate Migration:__
 
-__Case 3__
-**Advocate Migration:** $H_1 \longrightarrow H_2$
+$H_0 \longrightarrow H_2$
 
-**Origin Exonyms:** $[\begin{matrix} x_0 & x_1 \end{matrix}]$
+**Origin Exonyms:**
 
-**Destination $\mathbf{X}$:** $[\begin{matrix} 0 & 0 & x_3 \end{matrix}]$
+$[\begin{matrix} x_0 & x_1 & x_2 \end{matrix}]$
 
-**Destination $\mathbf{Y}$:** $[\begin{matrix} x_0 & x_1 & 0 \end{matrix}]$
+**Destination**
 
+$\mathbf{X}$: $[\begin{matrix} 0 & 0 & x_3 \end{matrix}]$
 
+$\mathbf{Y}$: $[\begin{matrix} x_0 & x_1 & 0 \end{matrix}]$
 
-|Display|Test|
-|---|---|
-||<span>&#36;&#91;&#92;begin&#123;matrix&#125; x&#8320;&#95; &amp; x&#8321;&#95; &amp; x&#8322;&#95; &#92;end&#123;matrix&#125;&#93;</span>|
+**Case 3 - Advocate Migration:** 
+
+$H_1 \longrightarrow H_2$
+
+**Origin Exonyms:** 
+
+$[\begin{matrix} x_0 & x_1 \end{matrix}]$
+
+**Destination**
+
+$\mathbf{X}$: $[\begin{matrix} 0 & 0 & x_3 \end{matrix}]$
+
+$\mathbf{Y}$: $[\begin{matrix} x_0 & x_1 & 0 \end{matrix}]$
 
 Cases 1 & 2 have distinct rules at the origin. Cases 2 & 3 have distinct rules at 
 the destination.
