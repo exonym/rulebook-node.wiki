@@ -428,8 +428,49 @@ common rule $r_0$.  Without a common rule, it is a different rulebook.
 
 __Case 1 - Advocate Migration:__
 
-$H_0 \longrightarrow H_1$
+$$
+H_0 \longrightarrow H_1
+$$
 
+**Origin Exonyms:**
+
+$$\left[ \begin{array}{ccc} x_0 & x_1 & x_2 \end{array} \right]$$
+
+**Destination**
+
+$$\mathbf{X} = \left[ \begin{array}{cc} 0 & 0 \end{array} \right]$$
+
+$$\mathbf{Y} = \left[ \begin{array}{cc} x_0 & x_1 \end{array} \right]$$
+
+__Case 2 - Advocate Migration:__
+
+$$H_0 \longrightarrow H_2$$
+
+**Origin Exonyms:**
+
+$$\left[ \begin{array}{ccc} x_0 & x_1 & x_2 \end{array} \right]$$
+
+**Destination**
+
+$$\mathbf{X} = \left[ \begin{array}{ccc} 0 & 0 & x_3 \end{array} \right]$$
+
+$$\mathbf{Y} = \left[ \begin{array}{ccc} x_0 & x_1 & 0 \end{array} \right]$$
+
+__Case 3 - Advocate Migration:__
+
+$$H_1 \longrightarrow H_2$$
+
+**Origin Exonyms:** 
+
+$$\left[ \begin{array}{cc} x_0 & x_1 \end{array} \right]$$
+
+**Destination**
+
+$$\mathbf{X} = \left[ \begin{array}{ccc} 0 & 0 & x_3 \end{array} \right]$$
+
+$$\mathbf{Y} = \left[ \begin{array}{ccc} x_0 & x_1 & 0 \end{array} \right]$$
+
+# TO DELETE
 **Origin Exonyms:**
 
 $[\begin{matrix} x_0 & x_1 & x_2 \end{matrix}]$
