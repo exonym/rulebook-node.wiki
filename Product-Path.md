@@ -19,7 +19,7 @@ of new rules.
 
 Whenever a financial penalty is imposed it will ideally distribute to 
 the network, so that the amount is meaningful for the person who needs 
-to pay and negligible for the Advocate who imposes it.
+to pay and negligible for the Moderator who imposes it.
 
 Apart from immutability and double-spending, we need
 the additional properties to be consistent with a decentralized
@@ -131,7 +131,7 @@ In the absence of a DAC, any kind of on-chain user registration
 results in the 'black-box governance problem' where
 users have a consistent identifier that are linked to an identity.
 
-We could still register Sources and Advocates and their key data, which
+We could still register Leads and Moderators and their key data, which
 would be a benefit; however, Exonym nodes require TLS certificates anyway,
 and so rooting to CAs is acceptable from a security point of view. 
 

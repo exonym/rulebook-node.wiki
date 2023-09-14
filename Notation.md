@@ -20,25 +20,25 @@ $$
 \mathbf{\Lambda_S}
 $$
 
-__Actors:__ Sources of a Rulebook Lambda.
+__Actors:__ Leads of a Rulebook Lambda.
 ___
 
 $$
 \mathbf{\Lambda_{S,A}}
 $$
 
-__Actors:__ Advocates and Sources of the Rulebook Lambda.
+__Actors:__ Moderators and Leads of the Rulebook Lambda.
 ___
 
 $$
 \mathbf{\Lambda_{0,A}}
 $$
 
-__Actors:__ Advocates of a particular Source $\Lambda_0$ of the Rulebook Lambda.  
+__Actors:__ Moderators of a particular Lead $\Lambda_0$ of the Rulebook Lambda.  
 
-If there is only one Source, $\Lambda_0$ would be `Advocate0`.  This is
+If there is only one Lead, $\Lambda_0$ would be `Moderator0`.  This is
  often the case, because describing problems usually only requires us 
- to consider one Source because all Advocates, no matter the Source, 
+ to consider one Lead because all Moderators, no matter the Lead, 
  respond in the same way.  This is not always the case and so the 
  comma separated subscripts are necessary.
 
@@ -75,10 +75,10 @@ $$
 $$
 
 Above some instance, $0$ of a class of `product` $Q$ is 
-honest under Advocate $H_{1,0}$ belonging to Source $H_1$. 
+honest under Moderator $H_{1,0}$ belonging to Lead $H_1$. 
 E.g., a 'Fair Trade' rulebook.
 
-They may be honest under many Advocates of the many applicable rulebooks
+They may be honest under many Moderators of the many applicable rulebooks
  and therefore the situation is better written in vector form;
 
 $$
@@ -135,7 +135,7 @@ The subscript $h_{H_0}$ communicates that $H_0$ is the Revocation Authority.
 The subscript $V_{H_0}(h)$ communicates that $H_0$ is the Inspector of the attribute $h$.
 
 For cases where both the inspector and the revocation authority are 
-the same as the rulebook Advocate, it is sufficient to write only 
+the same as the rulebook Moderator, it is sufficient to write only 
 $T_c(\Sigma + H_0)$ because the revocation handle is _always_ verifiably 
 encrypted into the proof token.  There may also be systems of Rulebooks 
 where third party Inspectors and/or Revocation Authorities are beneficial.
@@ -163,7 +163,7 @@ Alice connects to Bob and provides byte data, $\mathbf{B}$ and challenge $c$.
 Bob replies with a proof of honesty under $H_0$
 
 ## Pseudonyms
-For a natural person to onboard to a rulebook Advocate, users 
+For a natural person to onboard to a rulebook Moderator, users 
 provides a slightly different proof to the proof of honesty.
 
 $$

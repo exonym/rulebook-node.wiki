@@ -2,23 +2,23 @@
 Exonym and Decentralized Rulebooks together provide a governance framework that 
 enables trustworthy transactions without centralized control.  
 
-Anyone can create a Rulebook for a particular topic and advocate 
+Anyone can create a Rulebook for a particular topic and Moderator 
 for it, which can be joined by any interested party. 
 
 The Rulebook is structured with a focused yet subjective Rulebook Document, 
-and then Sources and Advocates extend and interpret it. The Source references 
-a set of baseline rules that are immutable and inherited by its chosen Advocates.
+and then Leads and Moderators extend and interpret it. The Lead references 
+a set of baseline rules that are immutable and inherited by its chosen Moderators.
 
 Anyone can subscribe to a Rulebook by agreeing to follow its rules when 
 they show it to Consumers, which is when the rulebook applies. This 
-subscription model, combined with the ability for anyone to create and advocate 
+subscription model, combined with the ability for anyone to create and Moderator 
 for a Rulebook, makes the system of rulebooks permissionless.
 
-Producers join the rulebook at an Advocate whose interpretation is closest 
+Producers join the rulebook at a Moderator whose interpretation is closest 
 to their own values and then they prove "current honesty" under it to Consumers.
 
 As Producers we expose ourselves to penalties, if we don't follow the rules, 
-because rejoining the same rulebook at any Advocate can be detected and 
+because rejoining the same rulebook at any Moderator can be detected and 
 importantly, without compromising privacy. 
 
 Decentralized rulebooks hold great potential for creating an Internet 
@@ -36,10 +36,10 @@ __Definitions:__
 |Term|Definition|
 |---|---|
 | Decentralized Rulebooks | A distributed software system facilitating multi-stakeholder governance.|
-| Rulebook | An identified rulebook document, the set of all Sources referencing that document, and the set of all Advocates trusted by the rulebook's Sources. |
+| Rulebook | An identified rulebook document, the set of all Leads referencing that document, and the set of all Moderators trusted by the rulebook's Leads. |
 | Exonym | A decentralized cryptographic identity system that enables Decentralized Rulebooks. |
 | _- an exonym_ | _A distinct cryptographic pseudonym for a distinct rule identifier._ |
-| Sybil | A centralized, closed source, clone resistant user onboarding system. |
+| Sybil | A centralized, closed Lead, clone resistant user onboarding system. |
 
 A distinction between systems of Decentralised Rulebooks and Exonym is needed 
 because combined they can be used to control online activties and the 
@@ -146,7 +146,7 @@ at a system level and in some cases at an institutional level.
 ## Scheme Overview
 > Recall: - Any web actor can take on any role.
 
-Let $H$ be an arbitrary Rulebook with Source's $\mathbf{H_S}$ Advocates 
+Let $H$ be an arbitrary Rulebook with Lead's $\mathbf{H_S}$ Moderators 
 $\mathbf{H_{S,A}}$ and a Producer $U_C$.  We define a Rulebook to be structured 
 as follows:
 
@@ -154,21 +154,21 @@ $$
     H \leftarrow \mathbf{H_S} \leftrightarrow \mathbf{H_{S,A}} \leftarrow U_C
 $$
 
-### Sources
+### Leads
 The public [verifiable rulebook document](../specification/rulebook-definition.md) is 
-referenced by one or more Sources, who inherit its rules by direct copy. When 
+referenced by one or more Leads, who inherit its rules by direct copy. When 
 established they generate and publish a set of machine verifiable 
 data $\mathbf{\chi_{H, S_0}}$ that binds their Node $H_{S_0}$ to rulebook $H$.
 
-### Advocates
-Advocates link to the Source they most align with by URL.  The Source's Exonym Node 
+### Moderators
+Moderators link to the Lead they most align with by URL.  The Lead's Exonym Node 
 is verified by inspecting $\mathbf{\chi_{H, S_0}}$.  Once verified, they generate and publish 
-$\mathbf{\chi_{H, S_0, A_0}}$, which binds the Advocate to the Source and the rulebook document.
+$\mathbf{\chi_{H, S_0, A_0}}$, which binds the Moderator to the Lead and the rulebook document.
 
-The Advocate sends their URL to the Source and if and only if the Source accepts them, 
-does it establish a shared ruleset and the Source/Advocate reputation system.
+The Moderator sends their URL to the Lead and if and only if the Lead accepts them, 
+does it establish a shared ruleset and the Lead/Moderator reputation system.
 
-The Advocate publishes their interpretations and extensions of the rulebook together 
+The Moderator publishes their interpretations and extensions of the rulebook together 
 with rule identifiers, $\mathbf{r}=[r_0, r_1, ..., r_N]$, and can 
 make the subscription available openly, or require access criteria. (Payment, membership 
 of another rulebook, complete a questionnaire, ...)
@@ -187,13 +187,13 @@ $$
   \mathbf{x_r} = [nym(r_i)]
 $$
 
-The function $nym(r_i)$ produces an exonym for the rule identifier $r_i$.  The Advocate 
+The function $nym(r_i)$ produces an exonym for the rule identifier $r_i$.  The Moderator 
 checks their Exonym Map and if the exonyms are clean they issue them a credential, $H_{S_0,A_0}$ and broadcast
 a `join` message to all listeners $\mathbf{H_{S,A}}$, who update their Exonym Maps.
 
 ### Producers
 Once Charlie has $H_{S_0,A_0}$ in his wallet, he can _"prove current honesty"_ without 
-interacting with the Advocate.  The proof is anonymous, in that another proof created by
+interacting with the Moderator.  The proof is anonymous, in that another proof created by
 Charlie cannot be inspected to have been created from the same identity. He can prove 
 ownership of one or more credentials, interactively or non-interactively.
 
@@ -259,18 +259,18 @@ We consider peer-to-peer transactions as transactions between people who have an
 existing relationship, that requires some extra trust. For all other transactions, 
 we consider them to take place on utilities or via non-interactive proofs.
 
-Selection is via a direct copy and merge of each Sources' signed Presentation Policy.  So, 
-they select all and deselect Sources and individual Advocates who they do not trust. A local
+Selection is via a direct copy and merge of each Leads' signed Presentation Policy.  So, 
+they select all and deselect Leads and individual Moderators who they do not trust. A local
 blacklist is maintained, so that the Consumer's method of verification doesn't need to 
-repeat actions and they can define default-deny or default-accept protocols for each source.
+repeat actions and they can define default-deny or default-accept protocols for each Lead.
 
 Verification is via installable software, a browser plug-in, or the Exonym 
 wallet (App Store / Play Store).
 
-Interpretation is optional as the Advocate has already interpreted a default, which both
+Interpretation is optional as the Moderator has already interpreted a default, which both
 counterparties can modify if they wish.
 
-Producers agree to terms under an Advocate that is acceptable to the Consumers.  
+Producers agree to terms under a Moderator that is acceptable to the Consumers.  
 ___
 
 __Example__
@@ -296,7 +296,7 @@ ___
 If Charlie cheats, Alice sends the proof token with evidence of cheating 
 to $H_0$, who can prevent Charlie from proving honesty to anyone else.
 
-For Charlie to join another Advocate, $H_1$ will require him to produce exonyms 
+For Charlie to join another Moderator, $H_1$ will require him to produce exonyms 
 under the rule identifiers.  Here we look at the informatics of this process 
 in detail. 
 
@@ -329,9 +329,9 @@ accountability.
 __Conditions__
 - Within a Rulebook there are lots of interpretations of the same rules and 
 each node is entitled to extend the rulebook. 
-- A Producer can subscribe to multiple Advocates in the same Rulebook. (Upgrades and downgrades)
-- All Advocates and Consumers must implement the zeroth rule $r_0$
-- A user subscribes to _all_ rules for their choice of Advocate.
+- A Producer can subscribe to multiple Moderators in the same Rulebook. (Upgrades and downgrades)
+- All Moderators and Consumers must implement the zeroth rule $r_0$
+- A user subscribes to _all_ rules for their choice of Moderator.
 
 > We don't consider rule origination here as it is a layer-3 system - Exonym is a layer-2 system.
 
@@ -340,10 +340,10 @@ Recall
 pooling, Alice cannot borrow credentials.
 - Alice can produce exactly one unique exonym for each rule identifier.
 
-Consider Advocates controlling for rules, as follows:
+Consider Moderators controlling for rules, as follows:
 
 $$
-H_0 := \begin{matrix}[r_0 && r_1  && r_2]\end{matrix}
+H_0 := \begin{matrix}[r_0 && r_1  && r_2]\end{matrix} 
 $$
 
 $$
@@ -355,8 +355,8 @@ H_2 := [\begin{matrix}r_0 && r_1  && r_3 \end{matrix}]
 $$
 
 #### Exonym Matricies
-Each node maintains two public exonym matricies; $\mathbf{X}$ and $\mathbf{Y}$
-for controlled and uncontrolled rules, respectively.  Explictly:
+Each node maintains two public exonym matrices; $\mathbf{X}$ and $\mathbf{Y}$
+for controlled and uncontrolled rules, respectively.  Explicitly:
 
 $$
 \mathbf{X} = \left[
@@ -368,10 +368,10 @@ $$
 \right]
 $$
 
-When Alice joins an Advocate, they publish Alice's undiscovered exonyms to 
+When Alice joins a Moderator, they publish Alice's undiscovered exonyms to 
 the controlled matrix and discovered exonyms, to the uncontrolled matrix.
 
-They store the mapping $x_0 \rightarrowtail h_A$ in their database; i.e. An advocate
+They store the mapping $x_0 \rightarrowtail h_A$ in their database; i.e. a Moderator
 can discover a revocation handle of a user from the zeroth exonym.
 
 On downgrade, Alice can still obtain the credential; but all exonyms are 
@@ -383,19 +383,19 @@ Exonym Matricies can be found.
 
 > N.B., If there are flagged rules, Alice has been revoked and she is denied the credential.
 
-We have solved 'Issue 1'.  Alice is not forced to join an Advocate, instead she 
+We have solved 'Issue 1'.  Alice is not forced to join a Moderator, instead she 
 can choose privilege loss.  If she wants to regain the privilege, she must reveal 
 the exonyms at which point she will identify which rule she was revoked for. In the 
 absence of third-party systems, if Alice chooses not to reveal the exonyms, 
-her actions are indeterminate by ANY web user. This includes all Advocates, 
-Sources, and Sybil. Her privacy cannot be infringed.
+her actions are indeterminate by ANY web user. This includes all Moderators, 
+Leads, and Sybil. Her privacy cannot be infringed.
 
-#### Preamble to Multi-Advocate subscriptions
+#### Preamble to Multi-Moderator subscriptions
 Rulebooks need to be reusable and practical and so we allow for upgrades
 and downgrades.  
 
 A user upgrades when they want access to a rule for a specific transaction, where 
-their current Advocate(s) don't control for that rule.  E.g., I can prove honesty
+their current Moderator(s) don't control for that rule.  E.g., I can prove honesty
 under a freedom of expression rulebook, $H_1$ but I want to write in a forum that minors
 also use and I need to agree to the higher standard of not using any profanities ($r_3$), $H_2$.
 
@@ -410,23 +410,23 @@ to the environment; but if I show up to the pub wearing a tuxedo, I may be recei
 differently than I would have if I was dressed like everyone else.  It's the 
 mirroring principle.
 
-Most users don't want to think about what Advocate they're subscribing to.  Most 
+Most users don't want to think about what Moderator they're subscribing to.  Most 
 will tend to think more about it after an experience that they don't want to 
 encounter again.  So "today's forum" might have low standards that they later need 
 to upgrade, or high-standards that they might not necessarily want to reveal in 
 tomorrow's forum.
 
-To solve this a user can subscribe to an Advocate with lower standards than one 
+To solve this a user can subscribe to a Moderator with lower standards than one 
 they are already honest under.
 
-> If two Advocates control for the same rules, the user cannot join.
+> If two Moderators control for the same rules, the user cannot join.
 
 
-#### Multi-Advocate Management
+#### Multi-Moderator Management
 To move from one rulebook to another will always be detected via the 
 common rule $r_0$.  Without a common rule, it is a different rulebook.
 
-__Case 1 - Advocate Migration:__
+__Case 1 - Moderator Migration:__
 
 $$
 H_0 \longrightarrow H_1
@@ -442,7 +442,7 @@ $$\mathbf{X} = \left[ \begin{array}{cc} 0 & 0 \end{array} \right]$$
 
 $$\mathbf{Y} = \left[ \begin{array}{cc} x_0 & x_1 \end{array} \right]$$
 
-__Case 2 - Advocate Migration:__
+__Case 2 - Moderator Migration:__
 
 $$H_0 \longrightarrow H_2$$
 
@@ -456,7 +456,7 @@ $$\mathbf{X} = \left[ \begin{array}{ccc} 0 & 0 & x_3 \end{array} \right]$$
 
 $$\mathbf{Y} = \left[ \begin{array}{ccc} x_0 & x_1 & 0 \end{array} \right]$$
 
-__Case 3 - Advocate Migration:__
+__Case 3 - Moderator Migration:__
 
 $$H_1 \longrightarrow H_2$$
 
@@ -492,7 +492,7 @@ Our objective is to revoke Alice's credential(s), so that for the rule(s) that s
 is being revoked for; a token claiming honesty cannot be interpreted as being
 currently honest under that rulebook.
 
-We must consider that Alice might have produced a token under an Advocate that does
+We must consider that Alice might have produced a token under a Moderator that does
 not control for the rule that she infringed. We therefore consider the transaction:
 
 $$
@@ -500,7 +500,7 @@ $$
 $$
 
 I.e., Alice is currently honest under $[H_0 + H_1 + H_2]$ and claims honesty to
-Bob under $H_2$ for $r_0$, $r_1$, and $r_3$.  She joins the Advocates 
+Bob under $H_2$ for $r_0$, $r_1$, and $r_3$.  She joins the Moderators 
 without prior revocaton, in the 
 order $H_1 \rightarrow H_0 \rightarrow H_2$ to produce the matrix rows:
 
@@ -513,19 +513,19 @@ $$\mathbf{X_{H_2}} = \left[ \begin{array}{ccc} 0 & 0 & x_3 \end{array} \right]$$
 
 If Alice is reported by Bob (with evidence) for $r_3$, she is reported to $H_2$ who
 controls for that rule.  They can revoke and broadcast a revoke message, without any 
-other Advocate performing any operation.  She can still prove honesty under $H_0$ and $H_1$.
+other Moderator performing any operation.  She can still prove honesty under $H_0$ and $H_1$.
 
 If Alice is reported for $r_1$ (or $r_0$) there are two outcomes: 
-1. $H_2$ responds to Bob with the forwarding Advocate, $H_1$ and does __not__ revoke $H_2$
+1. $H_2$ responds to Bob with the forwarding Moderator, $H_1$ and does __not__ revoke $H_2$
 2. Bob sends the token to $H_1$, and $H_1$ may revoke.
 3. If and only if they revoke: they broadcast a revoke message that contains a representation of $x_0$.
-4. Advocates not controlling for $r_1$, where their proof can be interpreted as being 
+4. Moderators not controlling for $r_1$, where their proof can be interpreted as being 
 honest under $r_1$ will be revoked. 
 
 In this case, all of them.  However if $H_1$ only controlled for $r_0$, Alice's
 $H_1$ credential would remain intact.
 
-Advocates can execute the revocation by looking up the revocation handle via 
+Moderators can execute the revocation by looking up the revocation handle via 
 the private mapping that was saved when she joined their node: 
 namely,  $x_0 \rightarrowtail h_A$ 
 
@@ -538,7 +538,7 @@ options available;
 - financial penalty
 - time penalty
 - ownership of a credential
-- total exclusion from a specific Source (restricted)
+- total exclusion from a specific Lead (restricted)
 
 Although it may seem restricted initially, the ownership 
 of a credential is highly adaptable and may necessitate 
@@ -548,17 +548,17 @@ where the individual must complete specific tasks before
 being granted access to certain privileges.
 
 The restrictions placed on total exclusion from a specific 
-source are twofold:
+Lead are twofold:
 
-- First, there must be another source available for the producer 
+- First, there must be another Lead available for the producer 
 to join. This ensures that the producer is not completely cut 
-off from all sources and still has the opportunity to engage 
+off from all Leads and still has the opportunity to engage 
 in transactions. 
 
-- Second, there must be at least one source that has not activated 
+- Second, there must be at least one Lead that has not activated 
 the permanent exclusion penalty. This means that even if a 
-producer is excluded from one source, they can still potentially 
-access other sources that have not imposed this strict penalty. 
+producer is excluded from one Lead, they can still potentially 
+access other Leads that have not imposed this strict penalty. 
 
 One potential application of the total-exclusion penalty would 
 be to establish a free-to-join network that attracts well-behaved users who 
@@ -569,7 +569,7 @@ rules that are high-risk.
 
 This approach could be particularly beneficial 
 for content moderation, where AI can handle routine cases for 
-free, while commercial subscription Advocates can handle the 
+free, while commercial subscription Moderators can handle the 
 more complex cases for producers who operate closer to the 
 limits of what is permissible.
 

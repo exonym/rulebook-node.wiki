@@ -121,7 +121,7 @@ It is only necessary when governance has already been established, i.e.,
 existing regulations. The NGO can't reasonably force itself onto the world’s 
 press, meaning that the industry granted them the right to govern. Without 
 enough journalists using the rulebook, it wouldn't be useful. The act of 
-joining grants the Advocate the right to govern under the stated context, 
+joining grants the Moderator the right to govern under the stated context, 
 but only when the journalist stands to benefit from the governance.
 
 Such an arrangement is objectively fair. Therefore, within the limits 
@@ -231,7 +231,7 @@ in time, it is valid forever. This is problematic because people's
 beliefs, needs, and desires can change over time, and what was once 
 a popular choice may no longer be the best option. Rulebooks handle these
 changes by allowing people to choose how they are going to transact 
-based on a diverse selection of Advocates.
+based on a diverse selection of Moderators.
 
 Another issue with online voting is that it can exclude individuals 
 who were not able to participate at the time of the vote. Just 
@@ -240,8 +240,8 @@ does not mean that their beliefs or desires should be invalidated.
 In order to truly represent a democratic system, online democracy must 
 be flexible enough to allow individuals to participate at any time 
 and ensure that everyone's voice is heard; again rulebooks facilitate
-this through the ability to choose an advocate, install a Source or 
-Advocate for an existing rulebook, and even write a new rulebook.
+this through the ability to choose a Moderator, install a Lead or 
+Moderator for an existing rulebook, and even write a new rulebook.
 
 Moreover, voting for someone to represent you every four years 
 is not the same as voting on everything that happens everywhere. 
@@ -284,12 +284,12 @@ Users and services elect to use controls that apply only for the transaction.
 This means the control must offer some benefit but also means that we can 
 create arbitrarily high standards without making the web too restrictive. 
 
-As a consumer, one can select all sources by default and deselect sources 
-and advocates that are found to be inappropriate. As a producer, one 
-can select advocates who most closely align with their values. Services 
+As a consumer, one can select all Leads by default and deselect Leads 
+and Moderators that are found to be inappropriate. As a producer, one 
+can select Moderators who most closely align with their values. Services 
 select rulebooks most appropriate to the transaction and deselect 
-sources and advocates who fail to offer protections. Advocates select 
-a source that is most in line with their values, and a source selects 
+Leads and Moderators who fail to offer protections. Moderators select 
+a Lead that is most in line with their values, and a Lead selects 
 (or develops) a rulebook document that is most broadly appropriate 
 to the target problem.
 
@@ -297,7 +297,7 @@ Rulebooks offer direct democracy without voting, where radical
 choices limit the size of the consuming audience, and illegal 
 choices result in an inability to find services.
 
-If a producer can select their own choice of advocate, 
+If a producer can select their own choice of Moderator, 
 then there is an elective process. They selected how they want to 
 be governed, and through doing so, they communicate their values 
 to other people who can select whether they want to interact with 
@@ -347,15 +347,15 @@ for them to interact with rulebooks, the process should be simple and
 straightforward - users should be able to select all and only filter 
 when they have a particular opinion or need.
 
-The Advocates associated with the rulebooks are all identified and 
+The Moderators associated with the rulebooks are all identified and 
 bound to their respective jurisdictions. They have a legal obligation 
 to act responsibly and follow the rules, and if they do anything illegal, 
 they can be prosecuted. This is what currently doesn't exist on the web - accountability.
 
-Therefore, most users will have no issues with selecting all Sources 
+Therefore, most users will have no issues with selecting all Leads 
 for all rulebooks and only filtering when they have an opinion. The 
-system has been designed to protect both people and the Sources, and 
-the accountability of the Advocates ensures that everyone is following 
+system has been designed to protect both people and the Leads, and 
+the accountability of the Moderators ensures that everyone is following 
 the rules. The only area of concern is where there may be state-sanctioned 
 malevolent rulebooks, but this is not an "Internet problem," and it 
 should not be treated as such. Instead, it should be addressed on a 
@@ -365,7 +365,7 @@ legal and regulatory level.
 The appeals process is an important part of any system that relies on 
 judgments and decisions made by individuals or groups. In this particular 
 system, the appeals process is triggered when a producer is revoked by an 
-advocate associated with the source. In such a scenario, the source becomes 
+Moderator associated with the Lead. In such a scenario, the Lead becomes 
 responsible for handling the final appeal.
 
 While this process is largely manual, it is designed to be transparent and 
@@ -374,10 +374,10 @@ provide all relevant data, including the transaction data and the response
 from the initial appeal, via their wallet. Additionally, the producer must 
 pay the associated fee to initiate the appeal.
 
-Once the evidence has been submitted, the source will review the information 
+Once the evidence has been submitted, the Lead will review the information 
 provided and then make a final judgment. It is important to note that the 
 judgment reached through this process is only considered final in the 
-context of the online appeals procedure. If either the advocate or the 
+context of the online appeals procedure. If either the Moderator or the 
 producer is unsatisfied with the outcome, there is an option for further 
 action via an offline legal path.
 
@@ -386,7 +386,7 @@ decisions made within this system are fair and just. While it may not
 always be perfect, it is designed to provide a transparent and reliable 
 mechanism for resolving disputes and ensuring that everyone involved is 
 held accountable for their actions. By carefully considering all of the 
-evidence and taking a thoughtful approach to decision-making, the source 
+evidence and taking a thoughtful approach to decision-making, the Lead 
 can help to ensure that the appeals process is as effective as possible.
 
 

@@ -45,24 +45,24 @@ evolving attitudes.
 # Isn't this Centralization?
 The notion that rulebooks are centralized is a baseless claim. While it may seem that rulebooks will be created
 and maintained by a group of individuals or a central authority; this does not mean that they are centralized
-in nature. In fact, rulebooks can be inherited by other Sources, and these Sources can enable their own Advocates to
+in nature. In fact, rulebooks can be inherited by other Leads, and these Leads can enable their own Moderators to
 follow the same set of rules.
 
-As long as the new source follows the same Trustworthy-Sources rulebook, there is nothing stopping it from enabling
+As long as the new Lead follows the same Trustworthy-Leads rulebook, there is nothing stopping it from enabling
 other entities to abide by the same rules. This is an important feature of rulebooks because it allows for a
-wider adoption of rules and promotes consistency across multiple sources. The decentralized nature of rulebooks
+wider adoption of rules and promotes consistency across multiple Leads. The decentralized nature of rulebooks
 ensures that they are not beholden to a single entity or group, and that they can evolve and adapt to changing circumstances.
 
 In conclusion, the idea that rulebooks are centralized is a fallacy. While they may be created and maintained by a
-central authority, rulebooks can be inherited by other sources, enabling a wider adoption of rules and promoting
+central authority, rulebooks can be inherited by other Leads, enabling a wider adoption of rules and promoting
 plurality. The decentralised nature of rulebooks ensures that they are not tied to a single entity or group,
 and that they can evolve and adapt to meet the needs of the wider community.
 
-## The Source
-Sources, which refer to groups or individuals, are centered around a Rulebook. However, the Rulebook does not belong
-to any specific entity. Any person or group can identify themselves as a Source by referencing the Rulebook and
-gathering like-minded Advocates to support their cause. To become an Advocate, a person or group can align themselves
-with a Source and identify themselves as such. Therefore, Rulebooks are highly decentralized systems that offer equal
+## The Lead
+Leads, which refer to groups or individuals, are centered around a Rulebook. However, the Rulebook does not belong
+to any specific entity. Any person or group can identify themselves as a Lead by referencing the Rulebook and
+gathering like-minded Moderators to support their cause. To become a Moderator, a person or group can align themselves
+with a Lead and identify themselves as such. Therefore, Rulebooks are highly decentralized systems that offer equal
 opportunities to everyone involved.
 
 
@@ -100,9 +100,9 @@ Our objective is to create systems with equal opportunities, not
 systems of equality.
 
 Consider an arbitrary game, where everyone is equal and players
-compete for some resource.  On an open, anonymous, permissionless system,
+compete for some reLead.  On an open, anonymous, permissionless system,
 it would be very difficult (perhaps impossible) to define a set of
-enforceable rules that prevented collaboration to win more resource.
+enforceable rules that prevented collaboration to win more reLead.
 And so people collaborate and skew the odds in their collective favour.
 That is why distributed systems, that have an initial condition of
 being maximally decentralized, tend towards centralization.
@@ -170,8 +170,8 @@ We do not use the term Self-Sovereign-Identity to avoid misconceptions with W3C'
 of the Linux Foundation, The Ethereum Foundation, and Microsoft.
 
 #### Blockchain
-There is no blockchain (yet) and for many reasons, but primarily they require a lot of resource.  Systems that require 
-non-negligible resource forces the system owner to seek revenue to support the system, which makes it easier to corrupt. 
+There is no blockchain (yet) and for many reasons, but primarily they require a lot of reLead.  Systems that require 
+non-negligible reLead forces the system owner to seek revenue to support the system, which makes it easier to corrupt. 
 
 #### Standards
 Exonym's objective is to enable accountable anonymous transactions on the Internet and while much of the cryptography underpinning Exonym is the same as SSI systems and users are

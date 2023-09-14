@@ -18,7 +18,7 @@ To set up an API key for your application, follow these steps:
 By following these steps, you will successfully set up an API key for your application. Remember to keep the API key information confidential to maintain the security of your system.
 
 ## End Points
-If you're an Advocate Service that issues Rulebook credentials and operates with restricted onboarding permissions, you may need to make decisions regarding the following actions:
+If you're a Moderator Service that issues Rulebook credentials and operates with restricted onboarding permissions, you may need to make decisions regarding the following actions:
 
 1. Issuing: Decide whether to grant a Rulebook credential to a user or entity. This action allows them to access the specified permissions and functionalities.
 

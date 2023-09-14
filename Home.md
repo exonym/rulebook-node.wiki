@@ -28,8 +28,8 @@ allows anyone to fill any role.  Breaching a rulebook results in a
 loss of privilege, and accountability is imposed only when the 
 offender tries to rejoin. 
 
-A rulebook is decentralized between Sources, and 
-Advocates who form a strong reputation system and the right to govern 
+A rulebook is decentralized between Leads, and 
+Moderators who form a strong reputation system and the right to govern 
 is established through these links.
 
 Next we'll look at a specific example of how this framework can be applied in practice.
@@ -48,26 +48,26 @@ amount of static data and that simple step is all that's needed
 to be able to repatriate their advertising standards from 
 private enterprise. 
 
-This is achieved by establishing the country as a Source 
-and digital advertising agencies in their own country as Advocates. 
+This is achieved by establishing the country as a Lead 
+and digital advertising agencies in their own country as Moderators. 
 It's a bit like regional licensing. In this case a license to 
 enforce advertising standards for ads targeted at that region.
 
-The Source maintains a list of agencies they trust to follow and enforce 
-their standards, and the Advocates self-regulate to advertise in their 
+The Lead maintains a list of agencies they trust to follow and enforce 
+their standards, and the Moderators self-regulate to advertise in their 
 own country, just like they do today.
 
 When advertising in another country, they agree to comply with 
 the regulations of that country by subscribing to one of their 
-Advocates.
+Moderators.
 
 The system enables countries to escape 
 the current paradigm of relying on private enterprise to enforce 
 their standards. Anyone who wants to advertise in that country 
-subscribes to one of the advocates. When actions are in the same 
+subscribes to one of the Moderators. When actions are in the same 
 country, the government can apply penalties as there's already an 
 existing government structure. However, when someone from a different
-country breaks the rules, a report to the Advocate results in privilege revocation
+country breaks the rules, a report to the Moderator results in privilege revocation
 for that agent and now they can apply even penalties to
 anyone who breaks the rules, no matter where they are in the world.
 
@@ -76,8 +76,8 @@ and is an innovative approach to a complex governance problem.
 
 > There is a Rulebook configuration point to note about this scheme.
 In this case the system ensures that an advertiser 
-who loses their privilege under one Advocate cannot switch to 
-another Advocate, but only within the same Source (country).
+who loses their privilege under one Moderator cannot switch to 
+another Moderator, but only within the same Lead (country).
 This approach allows advertisers to advertise in multiple 
 countries, and if they violate the regulations of one country, 
 it only affects their privilege in that specific country. 
@@ -96,7 +96,7 @@ Bob wants to know that Alice is honest.  He might be buying something,
 imposing T&Cs onto Alice, or just accepting a link where he needs to 
 trust the information.
 
-Alice proves Current Honesty to Bob under an Advocate's interpretation 
+Alice proves Current Honesty to Bob under a Moderator's interpretation 
 $H_0$ of a Decentralised Rulebook $H$.
 
 If Alice cheats, Bob shows evidence to $H_0$ who can stop 
@@ -119,7 +119,7 @@ reveals that she has broken rules and $H_1$ can impose a penalty.
 - Only when the alleged offender tries to rejoin can accountability be imposed.
 - Each rulebook applies to a narrow context to make them easier to define and manage.
 - Each rulebook is written as the lowest standard that we should be willing to accept.
-- Interpretations of the rulebook increase the standard to what Sources and Advocates believe is desirable.
+- Interpretations of the rulebook increase the standard to what Leads and Moderators believe is desirable.
 - Controllers must maintain reputation.
 - Strong incentives and disincentives for controllers.
 - A sovereign nation can repatriate governance from global platforms for their citizens.
@@ -140,7 +140,7 @@ reveals that she has broken rules and $H_1$ can impose a penalty.
 See dedicated page.
 
 # Structure
-Let $H$ be an arbitrary Rulebook with Sources $\mathbf{H_S}$ Advocates 
+Let $H$ be an arbitrary Rulebook with Leads $\mathbf{H_S}$ Moderators 
 $\mathbf{H_{S,A}}$ and a Producer $U_C$.  We define a Rulebook to be structured 
 as follows:
 
@@ -148,26 +148,26 @@ $$
     H \leftarrow \mathbf{H_S} \leftrightarrow \mathbf{H_{S,A}} \leftarrow U_C
 $$
 
-A Rulebook is referenced by one or more Sources, who inherit its rules.  Advocates 
-link to the Source they most align with, who links back to them and again inherit 
-its rules.  This establishes a shared ruleset and the Source/Advocate reputation system.
+A Rulebook is referenced by one or more Leads, who inherit its rules.  Moderators 
+link to the Lead they most align with, who links back to them and again inherit 
+its rules.  This establishes a shared ruleset and the Lead/Moderator reputation system.
 
-Charlie, $U_C$ who is a 'Producer' chooses the Advocate he most aligns with and 
-without interacting with the Advocate, anonymously proves honesty to peers and 
+Charlie, $U_C$ who is a 'Producer' chooses the Moderator he most aligns with and 
+without interacting with the Moderator, anonymously proves honesty to peers and 
 utilities on the open web.
 
 Consumers and web utilities (services) select and further interpret useful Rulebooks 
-to fit the transactional context.  They deselect Sources and individual Advocates 
+to fit the transactional context.  They deselect Leads and individual Moderators 
 who they do not trust.
 
-Producers agree to terms under an Advocate that is acceptable to the counterpart(s).  
+Producers agree to terms under a Moderator that is acceptable to the counterpart(s).  
 
 The right to govern is established as follows:
-- A Source asserts an interest in governing the web within some narrow scope.
-- Advocates grant the Source the right to govern in that context, by linking to them.
-- A Producer grants the Advocate the right to govern, by subscribing to them.
+- A Lead asserts an interest in governing the web within some narrow scope.
+- Moderators grant the Lead the right to govern in that context, by linking to them.
+- A Producer grants the Moderator the right to govern, by subscribing to them.
 - A Producer only exposes themselves to governance when they show the credential.
-- A Producer allows an Advocate to impose a penalty by identifying themselves.
+- A Producer allows a Moderator to impose a penalty by identifying themselves.
 
 > __Assertion__
 >
@@ -183,13 +183,13 @@ placements. To combat these issues, we can deploy a Rulebook with
 a single rule: _"Follow advertising standards."_ 
 
 Each country's advertising regulatory 
-body installs a Source that references the Rulebook. Every digital 
+body installs a Lead that references the Rulebook. Every digital 
 advertising agency in a country (such as Germany) then installs an 
-Advocate that references their country's Source. The Source then 
-links back to the Advocate to confirm their validity. 
+Moderator that references their country's Lead. The Lead then 
+links back to the Moderator to confirm their validity. 
 
 Each agency registers their employees as representatives of the 
-agency, and each Advocate enables automated onboarding. Any ad 
+agency, and each Moderator enables automated onboarding. Any ad 
 targeted at a specific country must be submitted to a whitebox 
 database, along with a proof of honesty. 
 
@@ -199,17 +199,17 @@ checks the advertiser's proof of honesty and inserts it into the
 metadata of the ad for user reporting.
 
 To participate in this system as an employed domestic ad agent, 
-one must subscribe to their employer's Advocate. Independent 
-domestic ad agents can subscribe to an Advocate in their own 
-country, and foreign ad agents can subscribe to an Advocate in 
+one must subscribe to their employer's Moderator. Independent 
+domestic ad agents can subscribe to a Moderator in their own 
+country, and foreign ad agents can subscribe to a Moderator in 
 the target nation of the ad campaign. Each ad agent subscribes 
-to one Advocate for each country they advertise in.
+to one Moderator for each country they advertise in.
 
 It's important to note that this system can be implemented by 
 individual countries and does not require participation from 
 the entire world. 
 
-By simply setting up the Sources and Advocates, advertisers 
+By simply setting up the Leads and Moderators, advertisers 
 can prove that they will comply with local advertising 
 regulations and that they will be honest with respect to them. This could reduce 
 fraudulent advertising practices and create a more trustworthy online advertising ecosystem.
@@ -222,30 +222,30 @@ authorities and create a more open and transparent advertising environment.
 ### The bare bones of the example
 
 - We define a Rulebook $F$ with a single rule of `"Follow advertising standards."`  
-- Each country's advertising regulatory body installs a Source referencing $F$.
-- Every Digital Advertising Agency in a country, (Germany (DE)) installs an Advocate, $F_{DE, i}$ 
-and links to their country's Source, $F_{DE}$
-- The Source links back to them to confirm they are a valid Advocate.
+- Each country's advertising regulatory body installs a Lead referencing $F$.
+- Every Digital Advertising Agency in a country, (Germany (DE)) installs a Moderator, $F_{DE, i}$ 
+and links to their country's Lead, $F_{DE}$
+- The Lead links back to them to confirm they are a valid Moderator.
 - Each agency registers their employees as representatives of the agency.
-- Each Advocate enables automated onboarding.
+- Each Moderator enables automated onboarding.
 - An ad targeted at a country, MUST be submitted to a whitebox database, together with a proof of honesty.
 - On upload of the ad, the ad service (e.g. GoogleAds) confirms 
 the ad's presence on the whitebox of each targeted country.
 - The ad placement service checks the advertisers proof of honesty and 
 inserts it into the metadata of the ad for user reporting.
 
-As an __employed domestic ad agent__: subscribe to the employers Advocate.
+As an __employed domestic ad agent__: subscribe to the employers Moderator.
 
-As an __independent domestic ad agent__: subscribe to an Advocate in their own country.  I.e., an Advocate in the set of $\mathbf{F_{DE}}$.
+As an __independent domestic ad agent__: subscribe to a Moderator in their own country.  I.e., a Moderator in the set of $\mathbf{F_{DE}}$.
 
-As a __foreign ad agent__: subscribe to an Advocate in the target nation of the ad campaign.
+As a __foreign ad agent__: subscribe to a Moderator in the target nation of the ad campaign.
 
-Each ad agent subscribes to one Advocate for each country they advertise in.
+Each ad agent subscribes to one Moderator for each country they advertise in.
 
-For many use cases, revocation from an Advocate belonging to one Source 
-would require revocation across many Advocates under different Sources.
-In this case, Sources are independent (by sovereign nation).  If the ad 
-agent had subscribed to many Advocates (ad agencies) under one Source (DE), 
+For many use cases, revocation from a Moderator belonging to one Lead 
+would require revocation across many Moderators under different Leads.
+In this case, Leads are independent (by sovereign nation).  If the ad 
+agent had subscribed to many Moderators (ad agencies) under one Lead (DE), 
 the chain revocation protocol would prevent the ad agent from proving honesty.
 
 > _N.B. we say "each country" here, like the whole world needs to participate for it to 
@@ -255,7 +255,7 @@ __Fit for Purpose__
 - For all cases, each ad agent is accountable to the government of the targeted nation. 
 - The scheme does not create barriers to entry.
 - Isolated to a single country, the market is structured like this today.
-- There's minimal administration for both Sources & Advocates.
+- There's minimal administration for both Leads & Moderators.
 - It does not solidify the position of incumbents. 
 - All agencies can advertise globally.
 - If an agent is revoked, they can no longer advertise in that region. (Sybil prevents it.)
@@ -263,7 +263,7 @@ __Fit for Purpose__
 
 
 ## [Rulebook](../specification/rulebook-definition.md)
-A Rulebook defines one or more subjective rules to be interpreted by Sources and Advocates. 
+A Rulebook defines one or more subjective rules to be interpreted by Leads and Moderators. 
 
 To maximize reusability Rulebooks support polymorphism for both rules and phrases.  
 
@@ -280,54 +280,54 @@ they are not personally accountable for what they do for their employer.
 Minors lack responsibility for their actions and so they act as a representative 
 of their parents.
 
-## Source
-A Source provides the broad strokes of a given Rulebook.  Their purpose is to accept 
-Advocates who they trust to interpret and extend the rulebook. Their role is mostly organizational.  
+## Lead
+A Lead provides the broad strokes of a given Rulebook.  Their purpose is to accept 
+Moderators who they trust to interpret and extend the rulebook. Their role is mostly organizational.  
 
-Penalties are defined at the Source level rather than the Rulebook level, so that they are
- federated.  The logic is that if a Source can lower penalties without increasing administration 
-for their Advocates, that Source is more effective and their approach should be adopted.
+Penalties are defined at the Lead level rather than the Rulebook level, so that they are
+ federated.  The logic is that if a Lead can lower penalties without increasing administration 
+for their Moderators, that Lead is more effective and their approach should be adopted.
 
-## Advocate
-Advocates interpret subjectivity in the rulebook and extend it with rules 
+## Moderator
+Moderators interpret subjectivity in the rulebook and extend it with rules 
 they believe increases Consumer protections without diminishing Producer freedoms 
 for the given network activity.
 
 ## Producer
-A web user who adds to the Internet.  Producers subscribe to Advocate interpretations 
+A web user who adds to the Internet.  Producers subscribe to Moderator interpretations 
 of rulebooks and through doing so agree to consumer protections. 
 
 ## Consumer
-A consuming web user.  Consumers select all Sources, deselects Sources and individual 
-Advocates who they don't agree with.
+A consuming web user.  Consumers select all Leads, deselects Leads and individual 
+Moderators who they don't agree with.
 
-The concept is that Consumers select all Sources and Advocates and then blacklist 
+The concept is that Consumers select all Leads and Moderators and then blacklist 
 controllers when they have an opinion. 
 
 ## Utility
 A utility or service provider.  E.g. Amazon, Google, Stripe, etc.
 
-## Source-Advocate Reputation System w.r.t Consumer Protections
-The relationship between the Source and the Advocate is based on 
+## Lead-Moderator Reputation System w.r.t Consumer Protections
+The relationship between the Lead and the Moderator is based on 
 trust and cooperation. The power balance is not based on a hierarchy 
 but on mutual agreement between the parties.
 
-The Source provides the basic guidelines for the Rulebook, which are 
-then interpreted and extended by Advocates who the Source trusts 
+The Lead provides the basic guidelines for the Rulebook, which are 
+then interpreted and extended by Moderators who the Lead trusts 
 to follow the rules and ensure consumer protection.
 
-The Advocate's job is to add more rules to the Rulebook, which 
+The Moderator's job is to add more rules to the Rulebook, which 
 will increase consumer protection without limiting Producer freedoms.
 
-The Producer agrees to follow Advocate interpretations of the 
+The Producer agrees to follow Moderator interpretations of the 
 Rulebook, which ensures consumer protection.
 
-The Consumer selects all Sources and Advocates, then removes 
+The Consumer selects all Leads and Moderators, then removes 
 any they disagree with.
 
-Penalties are defined by the Source to allow for a decentralized 
-penalty system. If a Source can lower penalties without adding 
-work for their Advocates, their approach is considered more 
+Penalties are defined by the Lead to allow for a decentralized 
+penalty system. If a Lead can lower penalties without adding 
+work for their Moderators, their approach is considered more 
 effective and should be followed.
 
 ___
@@ -358,17 +358,17 @@ ___
 The Exonym network is a collection of [nodes](node.md) that generate, publish and broadcast 
 cryptographic data to increase trust in anonymous transactions.
 
-Sources and Advocates are incentivized to run nodes because they want to add their 
+Leads and Moderators are incentivized to run nodes because they want to add their 
 interpretation of the rules to the Internet.  (E.g. interpretations of the First 
 Amendment of the US Constitution on Social Media.)
 
-An underlying distributed ledger registers Source/Advocate data<sup>[1]</sup>.  Each Node 
+An underlying distributed ledger registers Lead/Moderator data<sup>[1]</sup>.  Each Node 
 exposes an API and maintain an exonym map  of rulebook activity.  Producers and 
 Consumers interact with others via their self-sovereign Wallet. Services request and 
 verify proofs via an API.
 
 Rules are freely composed in a JSON document.  There is an immutable part (the Rulebook 
-that Sources reference) and a mutable part (the interpretation and extension of the rules).
+that Leads reference) and a mutable part (the interpretation and extension of the rules).
 
 A Rule Origination System secured with multiple Rulebooks opens the proposition and 
 composition of rules to all actors, whether they are controllers or not.

@@ -1,18 +1,18 @@
 # Exonym Roles
-Thoughout this documentation, we use bespoke role names such as Source, 
-Advocate, Producer, and Consumer to define the specific roles involved 
+Thoughout this documentation, we use bespoke role names such as Lead, 
+Moderator, Producer, and Consumer to define the specific roles involved 
 in governing transactions. 
 
-We begin with two key roles: __Rulebook Document Authors__ and Sources.
+We begin with two key roles: __Rulebook Document Authors__ and Leads.
 A Rulebook Document Author can be anyone who can write a rulebook 
 that gains widespread agreement.
 
-A __Source__ is an identified web user who is interested in 
+A __Lead__ is an identified web user who is interested in 
 governing the web according to a specific rulebook. 
 They are typically trusted and believed to independently 
 support some aspect of society. 
 
-Sources onboard __Advocates__, who fall under a jurisdiction and 
+Leads onboard __Moderators__, who fall under a jurisdiction and 
 help resolve the problem of a global network facilitating regional 
 transactions.
 
@@ -39,11 +39,11 @@ tedious.
 Anyone who wants to write one and can write it in a way that lots of 
 people can agree with.
 
-## Source
+## Lead
 Any identified web user who has an interest in governing the web in the way defined by
 the rulebook. 
 
-A Source will often be someone who has a brand and (in their own way)
+A Lead will often be someone who has a brand and (in their own way)
 trusted and believed to independently support some aspect of society.
 
 
@@ -56,25 +56,25 @@ to __Alliance Defending Freedom__ and __Black Guns Matter__.
 > Facebook must be trustworthy when it comes to targeting ads, or they'll risk hurting their business_
 > 
 
-Sources are above Sovereign Nations in that they represent the 
+Leads are above Sovereign Nations in that they represent the 
 international aspects of web governance.  
 
-It's better if a Source is not a nation state, unless they
+It's better if a Lead is not a nation state, unless they
 are applying rules that _only_ apply to people or activities that country.
 In that case it's _good_ if they are a regulatory organization in a country.
 
-Sources onboard Advocates who always fall under a jurisdiction.  This 
+Leads onboard Moderators who always fall under a jurisdiction.  This 
 is how the _global network facilitating regional transactions_
 problem is resolved.
 
-Groups in the UN's IGF should be very keen on setting up Sources.
+Groups in the UN's IGF should be very keen on setting up Leads.
 
 > __We can build systems that protect our own rights on the web.__
 >
 
 
-## Advocate
-Any identified web user, who has aligned with a Source controlling
+## Moderator
+Any identified web user, who has aligned with a Lead controlling
 for a specific Rulebook.
 
 They are interested in adding their interpretation to the network. 
