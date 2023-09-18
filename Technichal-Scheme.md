@@ -26,7 +26,7 @@ governance model that is transparent, accountable, and community-driven,
 and that can be scaled up and implemented cost-effectively.
 ________
 
-**References:**  [Roles](roles.md), [Notation](notation.md), [FAQ](faq.md#exonym-smart-contracts-and-blockchain)
+**References:**  [Roles](Roles.md), [Notation](Notation.md), [FAQ](FAQ.md#exonym-smart-contracts-and-blockchain)
 
 ________
 
@@ -68,8 +68,8 @@ and governance is owned by interested web users.
 set of all rulebooks.
 
 _____
-For a deeper dive into the [processes and philosophy](process.md) see the dedicated page or the 
-[introductory materials](main.md). This page focuses on the informatics.
+For a deeper dive into the [processes and philosophy](Philosophy.md) see the dedicated page or the 
+[introductory materials](Home.md). This page focuses on the informatics.
 _____
 # Identity Mixer as a Basis
 Exonym uses Identity Mixer (IDMX), which is controlled through a set 
@@ -155,7 +155,7 @@ $$
 $$
 
 ### Leads
-The public [verifiable rulebook document](../specification/rulebook-definition.md) is 
+The public [verifiable rulebook document](Rulebook-Definition.md) is 
 referenced by one or more Leads, who inherit its rules by direct copy. When 
 established they generate and publish a set of machine verifiable 
 data $\mathbf{\chi_{H, S_0}}$ that binds their Node $H_{S_0}$ to rulebook $H$.
@@ -174,14 +174,12 @@ make the subscription available openly, or require access criteria. (Payment, me
 of another rulebook, complete a questionnaire, ...)
 
 Charlie, $U_C$ who is a 'Producer', has not previously joined the rulebook at 
-any $\mathbf{H_{S,A}}$, and has already [onboarded](../sybil/sybil.md) to Sybil $\Sigma$, subscribes 
+any $\mathbf{H_{S,A}}$, and has already [onboarded](Sybil.md) to Sybil $\Sigma$, subscribes 
 with the interactive proof:
 
 $$
 U_C \xrightarrow{T_c(\Sigma_{*} + \mathbf{x_r})} H_{S_0, A_0}
 $$
-
- 
 
 $$    
   \mathbf{x_r} = [nym(r_i)]
@@ -190,6 +188,13 @@ $$
 The function $nym(r_i)$ produces an exonym for the rule identifier $r_i$.  The Moderator 
 checks their Exonym Map and if the exonyms are clean they issue them a credential, $H_{S_0,A_0}$ and broadcast
 a `join` message to all listeners $\mathbf{H_{S,A}}$, who update their Exonym Maps.
+
+> _Leads_ have historically been called __Sources__
+> 
+> _Moderators_ have historically been called __Hosts__ and __Advocates__
+>
+> We make effort to keep documentation up to date, but these names can appear in the code.
+
 
 ### Producers
 Once Charlie has $H_{S_0,A_0}$ in his wallet, he can _"prove current honesty"_ without 

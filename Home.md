@@ -83,7 +83,7 @@ countries, and if they violate the regulations of one country,
 it only affects their privilege in that specific country. 
 
 ## Transactional Concept
-<sup>[Notation Guide](notation.md)</sup>
+<sup>[Notation Guide](Notation.md)</sup>
 
 Let's get into the weeds.
 
@@ -136,7 +136,7 @@ reveals that she has broken rules and $H_1$ can impose a penalty.
 - __Peer-to-peer__: identities are self-sovereign and transactions are p2p.
 - __Anonymous__: no two proofs can be shown to be from the same user.
 
-## [Product Path](product-path.md)
+## [Product Path](Product-Path.md)
 See dedicated page.
 
 # Structure
@@ -262,7 +262,7 @@ __Fit for Purpose__
 - The agent can advertise elsewhere and so extra-judicial overreach has been avoided.
 
 
-## [Rulebook](../specification/rulebook-definition.md)
+## [Rulebook](Rulebook-Definition.md)
 A Rulebook defines one or more subjective rules to be interpreted by Leads and Moderators. 
 
 To maximize reusability Rulebooks support polymorphism for both rules and phrases.  
@@ -355,7 +355,7 @@ harms and loss of life.
 ___
 
 # System Overview
-The Exonym network is a collection of [nodes](node.md) that generate, publish and broadcast 
+The Exonym network is a collection of nodes that generate, publish and broadcast 
 cryptographic data to increase trust in anonymous transactions.
 
 Leads and Moderators are incentivized to run nodes because they want to add their 
