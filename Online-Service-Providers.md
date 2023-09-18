@@ -84,7 +84,10 @@ authenticated for `entry`.
 > `ExonymAuthenticate` will be enhanced with these configurations before live.
 
 ## Set-up
-To configure various types of authentication contexts, you would utilize the `SsoConfigWrapper`. Here, we guide you through setting up three different authentication mechanisms for each user. Each example involves the creation of an `SsoConfigWrapper` instance, which is then customized according to the requirements of each authentication type.
+To configure various types of authentication contexts, you would utilize the `SsoConfigWrapper`. 
+Here, we guide you through setting up three different authentication mechanisms for each context.
+Each example involves the creation of an `SsoConfigWrapper` instance, which is then customized 
+according to the requirements of each authentication type.
 
 ### Basic Authentication
 
@@ -164,6 +167,8 @@ This command can either find the endonym for that context if the user is authent
 > Recall, that they may be on device, or on a desktop authenticating from a new connection.  The job here is to successfully link the two together.
 
 ### Proof Token
+The Proof Token is submitted via the user's wallet, which is a basic Smart Phone app.
+
 The `Challenge` has all the data needed for the the user to produce a proof token and the proof token will be associated with the session where the challenge was sent.
 
 As stated above: requests for privileged access for authenticated users are verified with:
