@@ -10,13 +10,15 @@ Exonym OSP verifications support the following types of authentications:
 
 A server can support multiple authentications for each user.
 
-The front-end is handled via the `exonym.js` script and the back-end via the Java `SDK`.
+The front-end is handled via the `exonym.js` script and the back-end via the Java SDK.
 
 ## Authentication Process
 
-1. Present the Challenge to the User
-2. Register Probe
+1. Compute Challenge
+2. Activate Authentication
 3. Accept Proof Token
+
+Note the initial `GET` may result in the discovery of an `endonym` for that user, if they are already authenticated within that context.
 
 The result is an authenticated `endonym` for the user for the requested context.
 
@@ -29,21 +31,20 @@ Once a user has been authenticated there is no need for further authentications 
 > `exonym.js` does not require any external libraries like `jquery`.
 
 ```javascript
-    function authCallBack(){
-        console.log("Called Auth Callback");
-        $("#auth_users").html("Authenticated");
-    }
+function authCallBack(){
+    console.log("Called Auth Callback");
 
-    exonym.ready(()=>{
-        exonym.init(authCallBack);
+}
 
-    });
+exonym.ready(()=>{
+    exonym.init(authCallBack);
 
+});
 ```
 
-The `init` method prepares the page to authenticate a user for their session.
+The `init()` method prepares the page to authenticate a user for their session, or discovers an endonym for the context.
 
-The `ready` method executes the specified callback function once the webpage is fully loaded, with compatibility for older browsers.
+The `ready()` method executes the specified callback function once the webpage is fully loaded, with compatibility for older browsers.
 
 Place the following scaffolding on the HTML page. 
 
@@ -63,25 +64,138 @@ Place the following scaffolding on the HTML page.
     </div>
 </div>
 ```
+> N.B All styles in `exonym.css` and HTML `id`s are namespaced with `exonym`.
 
-> N.B All styles in exonym.css and IDs are namespaced with `exonym`.
+Once a user is authenticated, `authCallBack()` will execute, which can make resource requests to other end-points.
 
-Once a user is authenticated, the callback will execute, which can make requests to other end-points.
+The `endPoint="exonym"` attribute on the `exonymAuthWrapper` `div` defines what resource the user is required to authenticate for.
+
+# Example Use Cases
+> For SSO configurations, see below.
+
+Consider a public forum that allows comments with anonymous up and down votes.
+
+When a user interacts with a thread, they `POST` to a `/transact` endpoint;
+
+```html
+<div id="exonymAuthWrapper" endPoint="transact">
+```
+The endpoint decides the necessary authentication.
+
+___
+
+__Scenario:__ Alice doesn't have an account for the platform; but uses Exonym for another service.
+
+___
+
+## Public Read, Domain-Wide Authenticated Post
+The platform offers a comment feature with service-wide public profile.
+
+Alice comments on a public thread.
+
+__POST__
+```javascript
+{"threadId" : "24ac0a92-f383-44fe-ad1d-bb39b9e7d6f2", "comment" : "Yes. We should do it!"}
+```
+__SSO CONFIGURATION__
+```javascript
+{"domain" : "https://example.com/global"}
+```
+As Alice isn't authenticated the platform maps the comment to the `sessionId`, keeps it in memory, and responds with an authentication challenge.
+
+Alice is on a desktop and so scans the resulting QR code with her smartphone camera, which sends an authentication token to `https://example.com/exonym`
+
+Once the token is received and verified, the `probe` is notified and the callback receives a unique endonym for the context `https://example.com/global`
+
+As Alice doesn't have an account, the service assigns her a default profile with a random screen name and her comment is displayed.
+
+The next time Alice authenticates; she will produce the same endonym and so she can manage her service profile.
+
+## Public Read, Local Authenticated Post
+SSO Configurations can be created at runtime, which allows for authentications at granular levels: so by forum, thread, or comment.
+
+__SSO CONFIGURATIONS__
+```javascript
+{"domain" : "https://example.com/forum-uuid"}
+{"domain" : "https://example.com/thread-uuid"}
+{"domain" : "https://example.com/uuid"}
+```
+N.B. `https://example.com/` MUST be used as a prefix. This prevents cross platform coercion to reveal permanent identifiers.  If you want cross-platform identifiers, then they MUST have an expiry date within 1Y.
+
+Offering these types of transactions carry service risk. There is nothing stopping an army of bots, for instance.
+
+## Public Read, Public Vote
+To allow comments and voting within a specific context, switch-on Sybil for clone account resistance.
+
+__SSO CONFIGURATION__
+
+```javascript
+{"domain" : "https://example.com/comment-uuid", "sybil" : true }
+```
+
+> The configuration `"revealSybilClass" : true` parameter is slated for a future release.
+>
+> The classes are `person`, `entity`, `robot`, `product`, `representative`.
+
+## Accountability
+Finally, if you want a rulebook to impose accountability; add its URN.
+
+__SSO CONFIGURATION__: To accept all Leads and Moderators under the identified rulebook.
+```javascript
+{
+  "domain" : "https://example.com/transact",
+  "honestUnder" : {
+    "urn:rulebook:29a655983776d9cd7b4be696ed4cd773e63e6d640241e05c3a40b5d81f5d1f1c" : {
+      "rulebookUID" : "urn:rulebook:29a655983776d9cd7b4be696ed4cd773e63e6d640241e05c3a40b5d81f5d1f1c",
+      "leadBlacklist" : [],
+      "moderatorBlacklist" : []
+    }
+  }
+}
+```
+
+__SSO CONFIGURATION__: To blacklist an entire Trust Network
+```javascript
+{
+  "domain" : "https://example.com/transact",
+  "honestUnder" : {
+    "urn:rulebook:29a655983776d9cd7b4be696ed4cd773e63e6d640241e05c3a40b5d81f5d1f1c" : {
+      "rulebookUID" : "urn:rulebook:29a655983776d9cd7b4be696ed4cd773e63e6d640241e05c3a40b5d81f5d1f1c",
+      "leadBlacklist" : [ "urn:rulebook:lead-name:29a655983776d9cd7b4be696ed4cd773e63e6d640241e05c3a40b5d81f5d1f1c" ],
+      "moderatorBlacklist" : [  ]
+    }
+  }
+}
+```
+__SSO CONFIGURATION__: To blacklist a Moderator.
+```javascript
+{
+  "domain" : "https://example.com/transact",
+  "honestUnder" : {
+    "urn:rulebook:29a655983776d9cd7b4be696ed4cd773e63e6d640241e05c3a40b5d81f5d1f1c" : {
+      "rulebookUID" : "urn:rulebook:29a655983776d9cd7b4be696ed4cd773e63e6d640241e05c3a40b5d81f5d1f1c",
+      "leadBlacklist" : [  ],
+      "moderatorBlacklist" : [ "urn:rulebook:lead-name:moderator-name:29a655983776d9cd7b4be696ed4cd773e63e6d640241e05c3a40b5d81f5d1f1c" ]
+    }
+  }
+}
+```
+Recall that users can join multiple Moderators under a single Rulebook, so by blacklisting Leads and Moderators; the platform limits their governance possibilities __for this service only__ and does __not__ limit their ability to access it.
 
 # Back-End
 Requests for privileged access for authenticated users are verified with:
 
 ```Java
 ExonymAuthenticate auth = ExonymAuthenticate.getInstance();
-boolean alreadyAuth = auth.isAuthenticatedQuiet(sessionId, "entry");
+boolean alreadyAuth = auth.isAuthenticatedQuiet(sessionId, "context0");
 ```
-The `...Quiet` method results in a boolean and does not throw an exception if unauthenticated. 
+The `...Quiet()` method results in a boolean and does not throw an exception if unauthenticated. 
 
-The `entry` string sets the context that the user is authenticated for and so it's 
-easy to provide logic that says, if they're authenticated for `rulebook`, then they're 
-authenticated for `entry`.
+The `context0` string in this example sets the authentication context and so it's 
+easy to provide logic that says, if they're authenticated for `context1`, then they're 
+authenticated for `context0`.
 
-> `ExonymAuthenticate` will be enhanced with these configurations before live.
+> `ExonymAuthenticate` will be enhanced with these configuration features before go-live.
 
 ## Set-up
 To configure various types of authentication contexts, you would utilize the `SsoConfigWrapper`. 
@@ -131,8 +245,8 @@ Through these examples, you can establish different layers of security and verif
 ## Authentication
 To authenticate using a given configuration, the following process is executed.
 
-1. Present the Challenge to the User
-2. Register Probe
+1. Register challenge to Session ID
+2. Register Probe for Challenge (on click)
 3. Accept Proof Token
 
 To protect the user against shared endonyms between domains, the token is always posted to:
@@ -142,8 +256,6 @@ https://example.com/exonym
 ```
 
 So the above `myDomain` variable would need to be set to `https://example.com`. 
-
-> If you use the microservice, that implements the `/exonym` public endpoint.
 
 Each service can have an infinite number of pseudonyms, but they must be under the same domain.  This is similar to CORS request limitations, but to protect users rather than resources. 
 
@@ -160,9 +272,7 @@ A challenge contains `json` data:
 > This is handled by `exonym.js` and is only important if you are implementing your own front end script.
 
 ### Probe
-On click of the 'Sign In' button, the browser sends a `{"probe":...` command.  
-
-This command can either find the endonym for that context if the user is authenticated, or it prepares a thread to wait for an authentication token from the user's wallet.
+On click of the 'Sign In' button, the browser sends a `{"probe":...` command.
 
 > Recall, that they may be on device, or on a desktop authenticating from a new connection.  The job here is to successfully link the two together.
 
