@@ -143,7 +143,7 @@ Finally, if you want a rulebook to impose accountability; add its URN.
 __SSO CONFIGURATION__: To accept all Leads and Moderators under the identified rulebook.
 ```javascript
 {
-  "domain" : "https://example.com/transact",
+  "domain" : "https://example.com/global",
   "honestUnder" : {
     "urn:rulebook:29a655983776d9cd7b4be696ed4cd773e63e6d640241e05c3a40b5d81f5d1f1c" : {
       "rulebookUID" : "urn:rulebook:29a655983776d9cd7b4be696ed4cd773e63e6d640241e05c3a40b5d81f5d1f1c",
@@ -157,7 +157,7 @@ __SSO CONFIGURATION__: To accept all Leads and Moderators under the identified r
 __SSO CONFIGURATION__: To blacklist an entire Trust Network
 ```javascript
 {
-  "domain" : "https://example.com/transact",
+  "domain" : "https://example.com/global",
   "honestUnder" : {
     "urn:rulebook:29a655983776d9cd7b4be696ed4cd773e63e6d640241e05c3a40b5d81f5d1f1c" : {
       "rulebookUID" : "urn:rulebook:29a655983776d9cd7b4be696ed4cd773e63e6d640241e05c3a40b5d81f5d1f1c",
@@ -170,7 +170,7 @@ __SSO CONFIGURATION__: To blacklist an entire Trust Network
 __SSO CONFIGURATION__: To blacklist a Moderator.
 ```javascript
 {
-  "domain" : "https://example.com/transact",
+  "domain" : "https://example.com/global",
   "honestUnder" : {
     "urn:rulebook:29a655983776d9cd7b4be696ed4cd773e63e6d640241e05c3a40b5d81f5d1f1c" : {
       "rulebookUID" : "urn:rulebook:29a655983776d9cd7b4be696ed4cd773e63e6d640241e05c3a40b5d81f5d1f1c",
